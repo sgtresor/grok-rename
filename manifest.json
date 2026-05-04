@@ -1,0 +1,10 @@
+{
+    "manifest_version": 3,
+    "version": "1.0",
+    "name": "X/Grok Download Renamer",
+    "description": "Rename file downloaded from x.com or grok.com",
+    "permissions": ["downloads"],
+    "background": {
+        "service_worker": "background.js"
+    }
+}
